@@ -185,9 +185,7 @@ I am interested in opportunities where I can contribute to real-world projects, 
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shaown-roy-cse&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
-</p>
+
 
 ---
 
