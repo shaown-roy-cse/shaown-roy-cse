@@ -183,9 +183,9 @@ I am interested in opportunities where I can contribute to real-world projects, 
 
 ---
 
-## 📈 Contribution Activity
-
-
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shaown-roy-cse&theme=tokyonight" width="49%" alt="Repository Languages"/>
+</p>
 
 ---
 
