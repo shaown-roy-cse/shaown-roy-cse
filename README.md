@@ -156,18 +156,19 @@ I am interested in opportunities where I can contribute, learn from experienced 
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shaown-roy-cse&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shaown-roy-cse&theme=tokyonight" width="100%" alt="GitHub Profile Summary"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaown-roy-cse&layout=compact&theme=tokyonight" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shaown-roy-cse&theme=tokyonight" width="49%" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shaown-roy-cse&theme=tokyonight" width="49%" alt="Most Used Languages"/>
 </p>
 
----
-
 <p align="center">
-  <b>Building solutions. Learning continuously. Growing every day. 🚀</b>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shaown-roy-cse&theme=tokyonight" width="49%" alt="Repositories Per Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shaown-roy-cse&theme=tokyonight&utcOffset=6" width="49%" alt="Productive Time"/>
 </p>
