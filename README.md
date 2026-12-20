@@ -70,8 +70,8 @@ A full-stack recruitment platform designed to connect job seekers and employers 
 - Applicant and interview management
 
 🔗 [Live Website](https://job-portal-nu-sand-90.vercel.app)  
-🔗 [GitHub Repository](https://github.com/shaown-roy-cse/Full-Stack-Job-Portal-and-Recruitment-System)
-
+🔗 [GitHub Repository](https://github.com/shaown-roy-cse/Full-Stack-Job-Portal-and-Recruitment-System)  
+🎥 [YouTube Demo](https://www.youtube.com/watch?v=iH0XWUpZKLs)
 ### 2. MentorMatch – Tech Mentorship Platform
 
 A mentorship platform connecting students with mentors through appointment booking and session management.
